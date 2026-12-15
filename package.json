@@ -1,0 +1,14 @@
+{
+  "name": "session-handler-caido",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "build": "caido-dev build",
+    "typecheck": "tsc --noEmit -p packages/backend"
+  },
+  "devDependencies": {
+    "@caido-community/dev": "latest",
+    "typescript": "^5.4.0"
+  },
+  "license": "MIT"
+}

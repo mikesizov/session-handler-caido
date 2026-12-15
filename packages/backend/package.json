@@ -1,0 +1,9 @@
+{
+  "name": "session-backend",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "devDependencies": {
+    "@caido/sdk-backend": "latest"
+  }
+}
